@@ -238,5 +238,3 @@ The `test.c` file includes the following test scenarios:
 ## License
 
 This project is open-source. Feel free to use, modify, and distribute it under the terms of the MIT License.
-
-> （注：文档部分内容可能由 AI 生成）
